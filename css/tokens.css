@@ -1,17 +1,58 @@
 :root {
   color-scheme: light;
-  --color-olive: #535c43;
-  --color-olive-deep: #3b4230;
-  --color-sage: #7a8466;
-  --color-cream: #f2efe6;
-  --color-clay: #b08a74;
+  /* Palette oficial Renally Alves | Estética */
+  --color-olive: #535C43;
+  --color-olive-deep: #3B4230;
+  --color-sage: #7A8466;
+  --color-cream: #F2EFE6;
+  --color-clay: #B08A74;
+
+  /* Papéis semânticos: cada tom vem da paleta oficial */
+  --color-page: var(--color-cream);
+  --color-surface: var(--color-cream);
+  --color-ink: var(--color-olive-deep);
+  --color-brand: var(--color-olive);
+  --color-support: var(--color-sage);
+  --color-detail: var(--color-clay);
   --color-line: rgb(59 66 48 / 18%);
+  --color-line-on-dark: rgb(242 239 230 / 24%);
 
   --font-light: "Jost", "Arial", sans-serif;
   --font-regular: "Jost", "Arial", sans-serif;
   --font-medium: "Jost", "Arial", sans-serif;
 
+  /* Escala tipográfica */
+  --type-display: clamp(4rem, 7.4vw, 7rem);
+  --type-heading-xl: clamp(2.6rem, 5.3vw, 5.2rem);
+  --type-heading-lg: clamp(2.2rem, 4.7vw, 4.45rem);
+  --type-heading-md: clamp(1.45rem, 2.5vw, 2rem);
+  --type-body-lg: clamp(1rem, 1.5vw, 1.16rem);
+  --type-body: 1rem;
+  --type-caption: 0.75rem;
+
+  /* Ritmo e geometria */
+  --space-1: 0.35rem;
+  --space-2: 0.65rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --space-7: 4.5rem;
+  --space-8: 6rem;
+  --radius-soft: 0.3rem;
+  --radius-round: 999px;
+
   --content-width: 76rem;
   --page-gutter: clamp(1.25rem, 5vw, 5rem);
+  --hero-width: 88rem;
+  --perspective-scene: 1150px;
+  --shadow-object: 0 2rem 4rem rgb(59 66 48 / 24%);
+
+  /* Movimento */
+  --motion-fast: 180ms;
+  --motion-base: 320ms;
+  --motion-reveal: 680ms;
+  --motion-orbit: 26s;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.2, 0.8, 0.2, 1.18);
 }

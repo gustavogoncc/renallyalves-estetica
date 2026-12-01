@@ -15,10 +15,31 @@
     animation-delay: 220ms;
   }
 
+  .hero__content > :nth-child(5) {
+    animation-delay: 280ms;
+  }
+
+  .hero-art__orbit {
+    animation: orbit-turn var(--motion-orbit) linear infinite;
+  }
+
+  .hero-art__orbit--reverse {
+    animation: orbit-turn 34s linear infinite reverse;
+  }
+
+  .hero-art__disc {
+    animation: emblem-float 6.5s var(--ease-out) infinite alternate;
+  }
+
+  .portrait-stage__orbit {
+    animation: portrait-orbit 32s linear infinite;
+  }
+
   .js [data-reveal] {
     opacity: 0;
-    transform: translateY(1rem);
-    transition: opacity 650ms var(--ease-out), transform 650ms var(--ease-out);
+    transform: translateY(1.1rem);
+    transition: opacity var(--motion-reveal) var(--ease-out), transform var(--motion-reveal) var(--ease-out), box-shadow var(--motion-base) ease, background-color var(--motion-base) ease;
+    transition-delay: var(--reveal-delay, 0ms);
   }
 
   .js [data-reveal].is-visible {
@@ -37,6 +58,21 @@
       transform: translateY(0);
     }
   }
+
+  @keyframes orbit-turn {
+    from { transform: rotateX(67deg) rotateZ(0deg); }
+    to { transform: rotateX(67deg) rotateZ(360deg); }
+  }
+
+  @keyframes emblem-float {
+    from { transform: translate3d(0, 0, 3rem) rotateY(-8deg); }
+    to { transform: translate3d(0, -0.45rem, 3.75rem) rotateY(8deg); }
+  }
+
+  @keyframes portrait-orbit {
+    from { transform: translateZ(1.5rem) rotateZ(-14deg); }
+    to { transform: translateZ(1.5rem) rotateZ(346deg); }
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -47,5 +83,11 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .hero-art__orbit,
+  .hero-art__disc,
+  .portrait-stage__orbit {
+    animation: none !important;
   }
 }
